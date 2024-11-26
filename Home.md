@@ -10,5 +10,5 @@ Welcome to the documentation for the Signature Verification System. Navigate to 
 6. [Usage Instructions](./Usage-Instructions)
 7. [Challenges and Solutions](./Challenges-and-Solutions)
 8. [Future Enhancements](./Future-Enhancements)
-9. [References](./References)
+
 
