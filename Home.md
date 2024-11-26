@@ -1,12 +1,14 @@
-# Project Overview
-## Title: Signature Verification System Using Deep Learning
-### Introduction:
-This project introduces a sophisticated Signature Verification System powered by advanced deep learning techniques. The system is designed to analyze and determine the authenticity of a signature, classifying it as either genuine or forged. By processing uploaded images of signatures, it leverages the capabilities of cutting-edge models such as Bidirectional Recurrent Neural Networks (BiRNN) and Convolutional Neural Networks (CNN). This approach ensures a high degree of accuracy and reliability, making it a robust solution for applications in critical domains like banking, government documentation, and legal authentication processes.1. 
-### Objective
-The Signature Verification System is designed to automate the process of verifying signatures for various institutions, such as banks, government agencies, and businesses. By leveraging advanced deep learning techniques, the system enhances security by accurately detecting forged signatures. This automation not only reduces the time and effort required for manual verification but also minimizes human error, ensuring a higher level of reliability and trust in the signature validation process.
-### Technologies Used:
-* Python, TensorFlow/Keras
-* Bidirectional RNN
-* CNN (Convolutional Neural Networks)
-* Django for the web interface
-* HTML/CSS/JavaScript for frontend
+# Signature Verification System Documentation
+
+Welcome to the documentation for the Signature Verification System. Navigate to different sections using the links below:
+
+1. [Project Overview](./Project-Overview)
+2. [System Requirements](./System-Requirements)
+3. [Installation Guide](./Installation-Guide)
+4. [Architecture](./Architecture)
+5. [Features](./Features)
+6. [Usage Instructions](./Usage-Instructions)
+7. [Challenges and Solutions](./Challenges-and-Solutions)
+8. [Future Enhancements](./Future-Enhancements)
+9. [References](./References)
+
